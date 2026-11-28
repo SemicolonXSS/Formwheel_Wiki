@@ -39,6 +39,7 @@
   return '<div class="wiki-document-tools">'+notes+'</div>'+out.join('\n');
  }
  function sourceFor(x,extended){
+  if(typeof pvpWikiBodies!=='undefined'&&Object.prototype.hasOwnProperty.call(pvpWikiBodies,x[0]))return pvpWikiBodies[x[0]];
   if(typeof projectGuideMap!=='undefined'&&Object.prototype.hasOwnProperty.call(projectGuideMap,x[0])){const parent=projectGuideMap[x[0]];const original=items.find(y=>y[0]===parent);return sourceFor(original,extended)+'\n\n---상위 문서---\n['+parent+']';}
   const details=(extended&&extended[x[0]])||[];
   const kind=x[2], id=x[0],name=x[1];
