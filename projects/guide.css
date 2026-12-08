@@ -1,1 +1,22 @@
 *{box-sizing:border-box}body{margin:0;font:16px/1.8 system-ui,sans-serif;background:#f7f8fc;color:#1b2340}header{padding:16px 24px;background:white;border-bottom:1px solid #dce2ef}main{max-width:850px;margin:24px auto;padding:24px;background:white;border-radius:16px}a{color:#373cba}li{margin:9px 0}h1{line-height:1.3}nav{display:flex;flex-wrap:wrap;gap:14px}@media(max-width:600px){main{margin:12px;padding:16px}}
+
+.wiki-skip-link:not(:focus) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.wiki-skip-link:focus {
+  position: fixed;
+  inset: 12px auto auto 12px;
+  z-index: 1;
+  padding: 8px 14px;
+  border: 2px solid currentColor;
+  border-radius: 6px;
+  background: white;
+}
+nav [aria-current="page"] {
+  font-weight: 700;
+  text-decoration-thickness: .15em;
+}
