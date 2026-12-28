@@ -1,0 +1,15 @@
+/* 2026-12 · Project-specific visual refresh. No logic, records or authentication changes. */
+:root{color:#17294b;background:#f6f8fc}
+body{background:radial-gradient(ellipse at 50% 0%,#edf4ff,transparent 550px),#f6f8fc}
+.hero{background:linear-gradient(110deg,#142e52,#294d86);border:1px solid #2c507e;box-shadow:0 16px 48px #142e5230;padding:clamp(22px,4vw,44px);border-radius:26px}
+.hero h1{letter-spacing:-.045em}.search{color:#192f55;background:#f9fbff}
+.layout{grid-template-columns:210px minmax(0,1fr)}
+.layout aside,.layout .panel{border-radius:20px;border-color:#dbe5f1;box-shadow:0 8px 26px #1c365c0b;min-width:0}
+.layout aside button.active,.layout aside button:hover{background:#e9f1fc;color:#234779}
+.cards .card{border-radius:17px;border-color:#dfE8f4;background:linear-gradient(130deg,#fff,#f9fbff);padding:clamp(14px,2vw,22px);min-width:0}
+.cards .card strong{color:#1a365f;line-height:1.4}.cards .card .emoji{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#eaf2fc;font-size:26px}
+.cards .card:hover{box-shadow:0 10px 22px #1d3f7620;border-color:#97b5e2}
+.tag,.toc a,.wiki-link{color:#285998}.btn.primary{background:#254b91;border-color:#254b91;color:#fff}
+.article h1{font-size:clamp(24px,4vw,34px);letter-spacing:-.035em}.article p{color:#405370}
+@media(max-width:700px){.hero{margin:12px;border-radius:20px}.layout{display:block}.layout aside button{min-height:44px}.cards{grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr))}}
+@media(prefers-reduced-motion:reduce){.cards .card{transition:none}.cards .card:hover{transform:none}}
